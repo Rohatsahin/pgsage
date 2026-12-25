@@ -1,0 +1,10 @@
+[
+  {"skill": "always report zero actual rows", "url": "https://www.postgresql.org/docs/current/using-explain.html", "phrase": "always report their actual row counts as zero"},
+  {"skill": "ignores network and result-serialization time", "url": "https://www.postgresql.org/docs/current/sql-explain.html", "phrase": "network transmission costs cannot be investigated"},
+  {"skill": "adds timing overhead", "url": "https://www.postgresql.org/docs/current/sql-explain.html", "phrase": "repeatedly reading the system clock"},
+  {"skill": "skip scan needs 18", "url": "https://www.postgresql.org/docs/current/release-18.html", "phrase": "skip scan"},
+  {"skill": "Rows Removed by Index Recheck", "url": "https://www.postgresql.org/docs/current/using-explain.html", "phrase": "Rows Removed by Index Recheck"},
+  {"skill": "jit_above_cost", "url": "https://www.postgresql.org/docs/current/runtime-config-query.html", "phrase": "jit_above_cost"},
+  {"skill": "the default is 4.0", "url": "https://www.postgresql.org/docs/current/runtime-config-query.html", "phrase": "The default is 4.0"},
+  {"skill": "otherwise the results differ", "url": "https://www.postgresql.org/docs/current/functions-subquery.html", "phrase": "result of NOT IN is null"}
+]
